@@ -26,10 +26,10 @@ Asisten AI menulis kode dengan cepat, tetapi jarang berhenti untuk bertanya baga
 
 Anda memerlukan [Claude Code](https://code.claude.com/docs). Pemeriksa batas juga memerlukan Python 3.10 atau lebih baru.
 
-Jalankan di Claude Code, dengan mengganti `OWNER` dengan akun GitHub tempat repositori ini berada:
+Jalankan di Claude Code:
 
 ```text
-/plugin marketplace add OWNER/arch
+/plugin marketplace add akma-digital/arch
 /plugin install arch@arch
 ```
 
@@ -37,7 +37,7 @@ Jalankan di Claude Code, dengan mengganti `OWNER` dengan akun GitHub tempat repo
 <summary>Mencoba dari salinan lokal</summary>
 
 ```bash
-git clone https://github.com/OWNER/arch.git
+git clone https://github.com/akma-digital/arch.git
 claude --plugin-dir ./arch
 ```
 

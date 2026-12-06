@@ -26,10 +26,10 @@ Coding assistants write code quickly, but rarely stop to ask how it should be or
 
 You need [Claude Code](https://code.claude.com/docs). The boundary checker also needs Python 3.10 or later.
 
-Run inside Claude Code, replacing `OWNER` with the GitHub account that hosts this repository:
+Run inside Claude Code:
 
 ```text
-/plugin marketplace add OWNER/arch
+/plugin marketplace add akma-digital/arch
 /plugin install arch@arch
 ```
 
@@ -37,7 +37,7 @@ Run inside Claude Code, replacing `OWNER` with the GitHub account that hosts thi
 <summary>Try it from a local copy</summary>
 
 ```bash
-git clone https://github.com/OWNER/arch.git
+git clone https://github.com/akma-digital/arch.git
 claude --plugin-dir ./arch
 ```
 

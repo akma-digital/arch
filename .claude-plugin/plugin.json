@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "Choose, build and protect a software architecture that fits the app you are making: plan, scaffold, feature, audit, decide.",
   "author": { "name": "Arch contributors" },
+  "repository": "https://github.com/akma-digital/arch",
   "license": "MIT",
   "keywords": ["architecture", "clean-architecture", "system-design", "adr", "audit"]
 }
