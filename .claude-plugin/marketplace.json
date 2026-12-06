@@ -1,0 +1,13 @@
+{
+  "name": "arch",
+  "owner": { "name": "Arch contributors" },
+  "description": "Architecture planning and auditing for Claude Code",
+  "plugins": [
+    {
+      "name": "arch",
+      "source": "./",
+      "description": "Choose, build and protect a software architecture that fits the app you are making.",
+      "category": "development"
+    }
+  ]
+}
